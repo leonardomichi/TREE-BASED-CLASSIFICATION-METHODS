@@ -15,3 +15,6 @@
 The datasets are not included. To run `code.R`, download them into the repository folder and open R there:
 - `data_cancer.csv`: the `data.csv` file of the [Breast Cancer Wisconsin (Diagnostic) dataset on Kaggle](https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data)
 - `winequality-red.csv`: red wine data of the [UCI Wine Quality dataset](https://archive.ics.uci.edu/dataset/186/wine+quality)
+
+## License
+The R code is released under the MIT License (see `LICENSE`). The datasets remain subject to the terms of their sources.
