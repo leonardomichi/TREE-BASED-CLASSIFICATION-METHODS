@@ -3,7 +3,7 @@ library(tree)
 library(ISLR2)
 library(ggplot2)
 library(cowplot)
-data_cancer=read.csv2("/Users/leonardomichi/Desktop/data_cancer.csv", header=T,sep=",",dec=".")
+data_cancer=read.csv2("data_cancer.csv", header=T,sep=",",dec=".")
 data_cancer=data.frame(data_cancer)
 data_cancer=data_cancer[-c(1,33)]
 data_cancer$diagnosis=factor(data_cancer$diagnosis)
@@ -96,8 +96,7 @@ tree.pred4=as.numeric(tree.pred4 > 0.5)
 matrice4=confusionMatrix(factor(tree.pred4),factor(boost.diagnosis.test))
 matrice4
 decision_tree=matrice1$overall[c(1,3,4)]
-baggin
-g_tree=matrice2$overall[c(1,3,4)]
+bagging_tree=matrice2$overall[c(1,3,4)]
 randomforest=matrice3$overall[c(1,3,4)]
 Boosting_tree=matrice4$overall[c(1,3,4)]
 decision_tree
@@ -106,7 +105,7 @@ randomforest
 Boosting_tree
 boxplot(decision_tree,bagging_tree,randomforest,Boosting_tree,names=c("decision tree","Bagging","randomforest","Boosting"),col="#1E77E8",border = "#E56E45")
 
-df=read.csv2("/Users/leonardomichi/Desktop/winequality-red.csv",header=T,sep=";",dec=".")
+df=read.csv2("winequality-red.csv",header=T,sep=";",dec=".")
 good=factor(ifelse(df$quality<=5,"no","yes"))
 df=data.frame(df,good)
 df=df[-12]
